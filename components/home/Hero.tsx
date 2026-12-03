@@ -1,3 +1,4 @@
+import Link from "next/link";
 import Container from "../Container";
 
 export default function Hero() {
@@ -14,9 +15,12 @@ export default function Hero() {
                     <p className="text-7xl">Sculpting Timeless</p>
                     <p className="text-7xl">Art since</p>
                     <p className="text-8xl">1975</p>
-                    <button className="bg-white border-2 border-black w-max px-4 py-2 rounded-2xl cursor-pointer">
+                    <Link
+                        href={"/products"}
+                        className="bg-white border-2 border-black w-max px-4 py-2 rounded-2xl cursor-pointer"
+                    >
                         Shop now
-                    </button>
+                    </Link>
                 </div>
             </section>
         </Container>

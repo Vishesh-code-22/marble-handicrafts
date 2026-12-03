@@ -1,0 +1,896 @@
+<!doctype html>
+
+<html lang="en">
+    <head>
+        <meta charset="utf-8" />
+        <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+        <meta content="web_standard" name="shell-type" />
+        <link href="https://fonts.googleapis.com" rel="preconnect" />
+        <link
+            crossorigin=""
+            href="https://fonts.gstatic.com"
+            rel="preconnect"
+        />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap"
+            rel="stylesheet"
+        />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0"
+            rel="stylesheet"
+        />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+            rel="stylesheet"
+        />
+        <style>
+            @layer base {
+                html,
+                body {
+                    margin: 0;
+                    padding: 0;
+                }
+                body {
+                    overscroll-behavior: none;
+                }
+                main > :first-child {
+                    margin-top: 0 !important;
+                }
+                main > :last-child {
+                    margin-bottom: 0 !important;
+                }
+            }
+            ::-webkit-scrollbar {
+                display: none;
+            }
+        </style>
+        <script src="https://cdn.tailwindcss.com"></script>
+        <script id="tailwind-config">
+            tailwind.config = {
+                darkMode: "class",
+                theme: {
+                    extend: {
+                        colors: {
+                            "surface-container-high": "#eae8e5",
+                            "primary-fixed-dim": "#c8c6c5",
+                            "tertiary-container": "#2a1800",
+                            "surface-container": "#efeeeb",
+                            "outline-variant": "#c4c7c7",
+                            "on-surface-variant": "#444748",
+                            primary: "#000000",
+                            "on-error-container": "#93000a",
+                            "on-primary-fixed-variant": "#474646",
+                            "surface-dim": "#dbdad7",
+                            "secondary-fixed-dim": "#e8c17b",
+                            "error-container": "#ffdad6",
+                            "tertiary-fixed": "#ffddb6",
+                            surface: "#fbf9f6",
+                            "on-surface": "#1b1c1a",
+                            "on-tertiary-container": "#9f7e56",
+                            "on-secondary-container": "#785a1f",
+                            "on-primary-container": "#858383",
+                            "on-secondary": "#ffffff",
+                            "surface-container-low": "#f5f3f0",
+                            "primary-fixed": "#e5e2e1",
+                            "surface-variant": "#e4e2df",
+                            "on-tertiary": "#ffffff",
+                            "secondary-fixed": "#ffdea7",
+                            tertiary: "#000000",
+                            "on-primary-fixed": "#1c1b1b",
+                            outline: "#747878",
+                            "surface-bright": "#fbf9f6",
+                            "surface-tint": "#5f5e5e",
+                            "primary-container": "#1c1b1b",
+                            "surface-container-highest": "#e4e2df",
+                            "inverse-on-surface": "#f2f0ed",
+                            secondary: "#775a1e",
+                            "inverse-primary": "#c8c6c5",
+                            background: "#fbf9f6",
+                            "on-error": "#ffffff",
+                            "surface-container-lowest": "#ffffff",
+                            error: "#ba1a1a",
+                            "on-secondary-fixed": "#271900",
+                            "on-secondary-fixed-variant": "#5d4206",
+                            "on-tertiary-fixed-variant": "#5c421f",
+                            "secondary-container": "#fdd48c",
+                            "on-primary": "#ffffff",
+                            "inverse-surface": "#30312f",
+                            "on-tertiary-fixed": "#2a1800",
+                            "tertiary-fixed-dim": "#e6c093",
+                            "on-background": "#1b1c1a",
+                        },
+                        borderRadius: {
+                            DEFAULT: "0.25rem",
+                            lg: "0.5rem",
+                            xl: "0.75rem",
+                            full: "9999px",
+                        },
+                        spacing: {
+                            gutter: "1.5rem",
+                            "space-xs": "0.5rem",
+                            "space-lg": "3rem",
+                            "space-md": "1.5rem",
+                            margin: "5rem",
+                            "space-sm": "1rem",
+                            "space-xl": "6rem",
+                        },
+                        fontFamily: {
+                            "body-md": ["Inter"],
+                            "display-lg": ["Inter"],
+                            "headline-lg-mobile": ["Inter"],
+                            "display-lg-mobile": ["Inter"],
+                            "title-md": ["Inter"],
+                            "label-lg": ["Inter"],
+                            "headline-md": ["Inter"],
+                            "label-md": ["Inter"],
+                            "headline-sm": ["Inter"],
+                            "body-lg": ["Inter"],
+                            "headline-lg": ["Inter"],
+                        },
+                        fontSize: {
+                            "body-md": [
+                                "14px",
+                                { lineHeight: "22px", fontWeight: "400" },
+                            ],
+                            "display-lg": [
+                                "64px",
+                                {
+                                    lineHeight: "72px",
+                                    letterSpacing: "-0.02em",
+                                    fontWeight: "400",
+                                },
+                            ],
+                            "headline-lg-mobile": [
+                                "28px",
+                                {
+                                    lineHeight: "34px",
+                                    letterSpacing: "-0.01em",
+                                    fontWeight: "500",
+                                },
+                            ],
+                            "display-lg-mobile": [
+                                "40px",
+                                {
+                                    lineHeight: "46px",
+                                    letterSpacing: "-0.02em",
+                                    fontWeight: "400",
+                                },
+                            ],
+                            "title-md": [
+                                "16px",
+                                {
+                                    lineHeight: "24px",
+                                    letterSpacing: "0.06em",
+                                    fontWeight: "500",
+                                },
+                            ],
+                            "label-lg": [
+                                "13px",
+                                {
+                                    lineHeight: "18px",
+                                    letterSpacing: "0.08em",
+                                    fontWeight: "500",
+                                },
+                            ],
+                            "headline-md": [
+                                "28px",
+                                {
+                                    lineHeight: "36px",
+                                    letterSpacing: "0.08em",
+                                    fontWeight: "600",
+                                },
+                            ],
+                            "label-md": [
+                                "12px",
+                                {
+                                    lineHeight: "16px",
+                                    letterSpacing: "0.04em",
+                                    fontWeight: "500",
+                                },
+                            ],
+                            "headline-sm": [
+                                "22px",
+                                {
+                                    lineHeight: "28px",
+                                    letterSpacing: "0em",
+                                    fontWeight: "600",
+                                },
+                            ],
+                            "body-lg": [
+                                "16px",
+                                { lineHeight: "26px", fontWeight: "400" },
+                            ],
+                            "headline-lg": [
+                                "40px",
+                                {
+                                    lineHeight: "48px",
+                                    letterSpacing: "-0.01em",
+                                    fontWeight: "500",
+                                },
+                            ],
+                        },
+                    },
+                },
+            };
+        </script>
+    </head>
+    <body class="bg-surface font-body-md text-body-md text-on-surface">
+        <header
+            class="fixed top-0 w-full z-50 bg-surface/80 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)]"
+        >
+            <div
+                class="h-16 w-full px-space-sm md:px-margin flex items-center justify-between"
+            >
+                <a
+                    class="font-headline-sm text-headline-sm font-bold text-on-surface tracking-tight"
+                    data-path="home"
+                    href="#"
+                    >Marble Handicrafts</a
+                >
+                <div class="flex items-center gap-gutter">
+                    <nav
+                        class="hidden md:flex items-center gap-space-md"
+                        data-active-classes="text-primary font-semibold"
+                    >
+                        <a
+                            class="font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-colors"
+                            data-path="home"
+                            href="#"
+                            >Home</a
+                        ><a
+                            class="font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-colors"
+                            data-path="categories"
+                            href="#"
+                            >Categories</a
+                        ><a
+                            class="font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-colors"
+                            data-path="about"
+                            href="#"
+                            >About</a
+                        ><a
+                            class="font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-colors"
+                            data-path="contact"
+                            href="#"
+                            >Contact</a
+                        >
+                    </nav>
+                    <div
+                        class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"
+                    >
+                        <span
+                            class="material-symbols-outlined text-on-primary text-[18px]"
+                            >person</span
+                        >
+                    </div>
+                </div>
+            </div>
+        </header>
+        <main class="w-full pt-16 bg-surface">
+            <div class="flex flex-col w-full">
+                <section
+                    class="w-full px-space-sm md:px-margin pt-space-md pb-space-lg"
+                >
+                    <nav
+                        aria-label="Breadcrumb"
+                        class="flex items-center gap-2 font-label-md text-label-md text-on-surface-variant mb-space-md"
+                    >
+                        <a
+                            class="hover:text-on-surface transition-colors"
+                            data-path="home"
+                            href="#"
+                            >Home</a
+                        >
+                        <span class="text-outline">/</span>
+                        <a
+                            class="hover:text-on-surface transition-colors"
+                            data-path="categories"
+                            href="#"
+                            >Categories</a
+                        >
+                        <span class="text-outline">/</span>
+                        <span class="text-on-surface font-medium"
+                            >Hindu Gods</span
+                        >
+                    </nav>
+                    <div
+                        class="grid grid-cols-1 lg:grid-cols-12 gap-gutter items-end"
+                    >
+                        <div class="lg:col-span-8">
+                            <p
+                                class="font-label-lg text-label-lg uppercase text-secondary mb-space-xs tracking-widest"
+                            >
+                                Sacred Sculptures · Makrana Marble
+                            </p>
+                            <h1
+                                class="font-headline-lg text-headline-lg text-on-surface"
+                            >
+                                Hindu Gods &amp; Goddesses
+                            </h1>
+                        </div>
+                        <div class="lg:col-span-4">
+                            <p
+                                class="font-body-md text-body-md text-on-surface-variant"
+                            >
+                                Hand-carved in Jaipur by master sthapati
+                                artisans using luminous Makrana white marble.
+                                Each murti balances classical iconography with
+                                serene, gallery-grade proportions.
+                            </p>
+                        </div>
+                    </div>
+                    <div
+                        class="mt-space-lg flex flex-col md:flex-row md:items-center justify-between gap-space-sm"
+                    >
+                        <div
+                            aria-label="Filter by deity"
+                            class="flex flex-wrap items-center gap-2"
+                            id="filter-pills"
+                            role="tablist"
+                        >
+                            <button
+                                class="filter-pill px-4 py-2 rounded-full font-label-lg text-label-lg uppercase transition-all bg-secondary-container text-on-secondary-fixed shadow-sm"
+                                data-filter="All"
+                                type="button"
+                            >
+                                All
+                            </button>
+                            <button
+                                class="filter-pill px-4 py-2 rounded-full font-label-lg text-label-lg uppercase transition-all bg-surface-container-high text-on-surface-variant hover:bg-surface-container-highest hover:text-on-surface"
+                                data-filter="Ganesha"
+                                type="button"
+                            >
+                                Ganesha
+                            </button>
+                            <button
+                                class="filter-pill px-4 py-2 rounded-full font-label-lg text-label-lg uppercase transition-all bg-surface-container-high text-on-surface-variant hover:bg-surface-container-highest hover:text-on-surface"
+                                data-filter="Shiva"
+                                type="button"
+                            >
+                                Shiva
+                            </button>
+                            <button
+                                class="filter-pill px-4 py-2 rounded-full font-label-lg text-label-lg uppercase transition-all bg-surface-container-high text-on-surface-variant hover:bg-surface-container-highest hover:text-on-surface"
+                                data-filter="Krishna"
+                                type="button"
+                            >
+                                Krishna
+                            </button>
+                            <button
+                                class="filter-pill px-4 py-2 rounded-full font-label-lg text-label-lg uppercase transition-all bg-surface-container-high text-on-surface-variant hover:bg-surface-container-highest hover:text-on-surface"
+                                data-filter="Lakshmi"
+                                type="button"
+                            >
+                                Lakshmi
+                            </button>
+                            <button
+                                class="filter-pill px-4 py-2 rounded-full font-label-lg text-label-lg uppercase transition-all bg-surface-container-high text-on-surface-variant hover:bg-surface-container-highest hover:text-on-surface"
+                                data-filter="Saraswati"
+                                type="button"
+                            >
+                                Saraswati
+                            </button>
+                        </div>
+                        <div
+                            class="flex items-center gap-space-sm self-start md:self-auto"
+                        >
+                            <span
+                                class="font-label-md text-label-md text-on-surface-variant"
+                                id="product-count"
+                                >9 Sculptures</span
+                            >
+                            <div class="relative">
+                                <select
+                                    aria-label="Sort sculptures"
+                                    class="appearance-none bg-surface-container-high text-on-surface font-label-lg text-label-lg pl-4 pr-10 py-2 rounded-lg cursor-pointer focus:outline-none"
+                                    id="sort-select"
+                                >
+                                    <option value="featured">
+                                        Sort: Featured
+                                    </option>
+                                    <option value="az">Name: A to Z</option>
+                                    <option value="za">Name: Z to A</option>
+                                </select>
+                                <span
+                                    class="material-symbols-outlined text-[18px] text-on-surface-variant pointer-events-none absolute right-3 top-1/2 -translate-y-1/2"
+                                    >expand_more</span
+                                >
+                            </div>
+                        </div>
+                    </div>
+                </section>
+                <section class="w-full px-space-sm md:px-margin pb-space-xl">
+                    <div
+                        class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter"
+                        id="product-grid"
+                    >
+                        <a
+                            class="product-card group flex flex-col w-full bg-primary-container rounded-xl p-space-sm transition-transform duration-300 hover:-translate-y-1 shadow-md"
+                            data-category="Ganesha"
+                            data-index="0"
+                            data-name="Seated Makrana Ganesha"
+                            data-path="product-detail"
+                            href="#"
+                        >
+                            <div
+                                class="w-full aspect-[4/5] rounded-lg overflow-hidden bg-surface-container-highest mb-space-sm"
+                            >
+                                <img
+                                    class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                                    data-alt="Hand-carved white Makrana marble statue of Lord Ganesha seated in lalitasana on a lotus pedestal, intricate crown and traditional ornaments, soft gallery spotlighting against a deep charcoal studio backdrop, serene artisanal aesthetic"
+                                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuDYLlRRiFk_i68bjXg6vYBPD6cTDFRJcBKvKYpcQ-UaPMraJWPokUH_8KjkgFzjAnoHbPf4vi9Bcu_MKOCqEzc9lR9V9Re0BQyo_JtJuF2q-qqpvdMLHLGA0uHP6Ls7nO5J_rfrB24dxa19qZKWryK6SMCRE0aoLQXVGPZ4t57V-f8gJSB0VAfignU2yhR5YmVim1DuzoR7N6r8bUtNJ01pLh1_yCGUMJFF88Cmav12"
+                                />
+                            </div>
+                            <div
+                                class="flex items-end justify-between gap-2 px-1 pb-1"
+                            >
+                                <div class="min-w-0">
+                                    <p
+                                        class="font-label-md text-label-md uppercase text-secondary-fixed-dim tracking-wider mb-1"
+                                    >
+                                        Hindu Gods · Ganesha
+                                    </p>
+                                    <h2
+                                        class="font-headline-sm text-headline-sm text-on-primary truncate"
+                                    >
+                                        Seated Makrana Ganesha
+                                    </h2>
+                                </div>
+                                <span
+                                    class="material-symbols-outlined text-on-primary-container group-hover:text-secondary-fixed-dim transition-colors text-[20px] shrink-0"
+                                    >arrow_forward</span
+                                >
+                            </div>
+                        </a>
+                        <a
+                            class="product-card group flex flex-col w-full bg-primary-container rounded-xl p-space-sm transition-transform duration-300 hover:-translate-y-1 shadow-md"
+                            data-category="Shiva"
+                            data-index="1"
+                            data-name="Meditating Adi Yogi Shiva"
+                            data-path="product-detail"
+                            href="#"
+                        >
+                            <div
+                                class="w-full aspect-[4/5] rounded-lg overflow-hidden bg-surface-container-highest mb-space-sm"
+                            >
+                                <img
+                                    class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                                    data-alt="Luminous white marble sculpture of Lord Shiva in deep meditation, crescent moon in matted locks, calm expression, subtle warm rim lighting on smooth polished stone, minimalist gallery photography"
+                                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuAiTHuSipooue5w85Gzh_Ird2NpNREPwUleuEeJJuNZrxXQ3jQN0Hi8KESYWrxDJZHLp1nC1xDq9695Ju6TnNok18P0lXBYzVffQteoT2_W8rv4h1YPM6hfX8nFhHgSA7n26E98foE37pZIEKHXinwWatsGskQH-acX6ATTjNSvwVhXAngikb3ne7kJhswBdoz0SusDJVZ3ATBJziC--2VWU6_6yaFZKm55WqGicw4n"
+                                />
+                            </div>
+                            <div
+                                class="flex items-end justify-between gap-2 px-1 pb-1"
+                            >
+                                <div class="min-w-0">
+                                    <p
+                                        class="font-label-md text-label-md uppercase text-secondary-fixed-dim tracking-wider mb-1"
+                                    >
+                                        Hindu Gods · Shiva
+                                    </p>
+                                    <h2
+                                        class="font-headline-sm text-headline-sm text-on-primary truncate"
+                                    >
+                                        Meditating Adi Yogi Shiva
+                                    </h2>
+                                </div>
+                                <span
+                                    class="material-symbols-outlined text-on-primary-container group-hover:text-secondary-fixed-dim transition-colors text-[20px] shrink-0"
+                                    >arrow_forward</span
+                                >
+                            </div>
+                        </a>
+                        <a
+                            class="product-card group flex flex-col w-full bg-primary-container rounded-xl p-space-sm transition-transform duration-300 hover:-translate-y-1 shadow-md"
+                            data-category="Krishna"
+                            data-index="2"
+                            data-name="Flute-Playing Radha Krishna"
+                            data-path="product-detail"
+                            href="#"
+                        >
+                            <div
+                                class="w-full aspect-[4/5] rounded-lg overflow-hidden bg-surface-container-highest mb-space-sm"
+                            >
+                                <img
+                                    class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                                    data-alt="Graceful white Makrana marble statue of Lord Krishna playing the bansuri flute beside Radha, flowing drapery carved in fine detail, warm golden ambient light against a dark matte background"
+                                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuA6EYIugNptu5Lj7fUA9u_ecVRaDIGwZTo3ed4YtuAqU5RE9X4kDkhSPBoleKs-tvjRXimYTQ-A5a1xIbwoNlVyVR4BrJGK9e8oKU80cdzRCa3Sjv3I07M2ViZnPWd7ACwkRn4T-LVozAQPNfqjPDz4V6C_d-pTPGOWx0RJN2P4HuSmHcNOS23Dnmd-C5LfT-kFmanfYE9TBZH5aB3bTO_4mjSAfbcbM_AF3-yi5i1a"
+                                />
+                            </div>
+                            <div
+                                class="flex items-end justify-between gap-2 px-1 pb-1"
+                            >
+                                <div class="min-w-0">
+                                    <p
+                                        class="font-label-md text-label-md uppercase text-secondary-fixed-dim tracking-wider mb-1"
+                                    >
+                                        Hindu Gods · Krishna
+                                    </p>
+                                    <h2
+                                        class="font-headline-sm text-headline-sm text-on-primary truncate"
+                                    >
+                                        Flute-Playing Radha Krishna
+                                    </h2>
+                                </div>
+                                <span
+                                    class="material-symbols-outlined text-on-primary-container group-hover:text-secondary-fixed-dim transition-colors text-[20px] shrink-0"
+                                    >arrow_forward</span
+                                >
+                            </div>
+                        </a>
+                        <a
+                            class="product-card group flex flex-col w-full bg-primary-container rounded-xl p-space-sm transition-transform duration-300 hover:-translate-y-1 shadow-md"
+                            data-category="Lakshmi"
+                            data-index="3"
+                            data-name="Padmasana Gajalakshmi"
+                            data-path="product-detail"
+                            href="#"
+                        >
+                            <div
+                                class="w-full aspect-[4/5] rounded-lg overflow-hidden bg-surface-container-highest mb-space-sm"
+                            >
+                                <img
+                                    class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                                    data-alt="Hand-sculpted white marble idol of Goddess Lakshmi seated on a blooming lotus, four arms holding lotus buds and abhaya mudra, delicate gold-toned stone accents, museum-grade studio lighting"
+                                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuAQepXGaJIV2hjFeTUJpZV_h7EH3G4JWT5vmYaBUR4GwQ6D_pzVrNHorltcInWTFtcd8uL_bE8NRaqYQ_7CwWEQNG0KR-4d2Oj4cUIgFB418gsWqDfrx8CXy4sk6bNzZ7nQa3O_G2YQG6fCOWU-agruQH2sX6m63SN0A5K3SQLOIQb9UXjNXzpK_QjwHd0QDIQykyh7aPKYvwAAPBJfjQAQgzBZzx3oycAb8urgwlEt"
+                                />
+                            </div>
+                            <div
+                                class="flex items-end justify-between gap-2 px-1 pb-1"
+                            >
+                                <div class="min-w-0">
+                                    <p
+                                        class="font-label-md text-label-md uppercase text-secondary-fixed-dim tracking-wider mb-1"
+                                    >
+                                        Hindu Gods · Lakshmi
+                                    </p>
+                                    <h2
+                                        class="font-headline-sm text-headline-sm text-on-primary truncate"
+                                    >
+                                        Padmasana Gajalakshmi
+                                    </h2>
+                                </div>
+                                <span
+                                    class="material-symbols-outlined text-on-primary-container group-hover:text-secondary-fixed-dim transition-colors text-[20px] shrink-0"
+                                    >arrow_forward</span
+                                >
+                            </div>
+                        </a>
+                        <a
+                            class="product-card group flex flex-col w-full bg-primary-container rounded-xl p-space-sm transition-transform duration-300 hover:-translate-y-1 shadow-md"
+                            data-category="Saraswati"
+                            data-index="4"
+                            data-name="Veena Vani Saraswati"
+                            data-path="product-detail"
+                            href="#"
+                        >
+                            <div
+                                class="w-full aspect-[4/5] rounded-lg overflow-hidden bg-surface-container-highest mb-space-sm"
+                            >
+                                <img
+                                    class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                                    data-alt="Finely carved white marble sculpture of Goddess Saraswati playing the veena, seated gracefully on a swan and lotus base, tranquil facial expression, soft directional gallery light"
+                                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuBbzhzXo7htpWuurq6HVEi2WXfb56-XZHJQJfXtD8FsGyapBr_88TAvZXIhyZryZ14FlDuqiiHAvFo5ug9kXXm5g07yMcWqsNPBrfYVIRhpHshhnWAhhj7io_cNWxY7UhY68xeBqV7fOh7sdONdeoOc4vXMpMz5dw0pCnPzuid7biml1gJZI_Nmh6IuFvI-fO4wzzaWogz-BaekNDkHZjd4gg0UgTpk9JpKTc46ce3i"
+                                />
+                            </div>
+                            <div
+                                class="flex items-end justify-between gap-2 px-1 pb-1"
+                            >
+                                <div class="min-w-0">
+                                    <p
+                                        class="font-label-md text-label-md uppercase text-secondary-fixed-dim tracking-wider mb-1"
+                                    >
+                                        Hindu Gods · Saraswati
+                                    </p>
+                                    <h2
+                                        class="font-headline-sm text-headline-sm text-on-primary truncate"
+                                    >
+                                        Veena Vani Saraswati
+                                    </h2>
+                                </div>
+                                <span
+                                    class="material-symbols-outlined text-on-primary-container group-hover:text-secondary-fixed-dim transition-colors text-[20px] shrink-0"
+                                    >arrow_forward</span
+                                >
+                            </div>
+                        </a>
+                        <a
+                            class="product-card group flex flex-col w-full bg-primary-container rounded-xl p-space-sm transition-transform duration-300 hover:-translate-y-1 shadow-md"
+                            data-category="Ganesha"
+                            data-index="5"
+                            data-name="Dancing Nritya Ganapati"
+                            data-path="product-detail"
+                            href="#"
+                        >
+                            <div
+                                class="w-full aspect-[4/5] rounded-lg overflow-hidden bg-surface-container-highest mb-space-sm"
+                            >
+                                <img
+                                    class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                                    data-alt="Dynamic white Makrana marble statue of Dancing Ganesha in celebratory posture, rhythmic curves and ornate temple jewelry carved in stone, dramatic high-contrast studio photography"
+                                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuCBpR-r5-6C2-OjXqVXg7PvhzflAUgGwO0EJg39G8VQGYqykm-hLlW6BEDYs_TzKSIykHV3gLeIzX8LmvNH_ac363PUgbgPHAKE2Re2u9scB9kMBCHNDrVapvpDJwxT4754iEsqviy8hrPtjod-KNq4rktEhlcJQGqMKs54X0tuseFlZXcNeBIZJDIOY3CHFRA3C558yeFvb5TzgQxO80wZYtnlG5ZyRzciK9tRbg-i"
+                                />
+                            </div>
+                            <div
+                                class="flex items-end justify-between gap-2 px-1 pb-1"
+                            >
+                                <div class="min-w-0">
+                                    <p
+                                        class="font-label-md text-label-md uppercase text-secondary-fixed-dim tracking-wider mb-1"
+                                    >
+                                        Hindu Gods · Ganesha
+                                    </p>
+                                    <h2
+                                        class="font-headline-sm text-headline-sm text-on-primary truncate"
+                                    >
+                                        Dancing Nritya Ganapati
+                                    </h2>
+                                </div>
+                                <span
+                                    class="material-symbols-outlined text-on-primary-container group-hover:text-secondary-fixed-dim transition-colors text-[20px] shrink-0"
+                                    >arrow_forward</span
+                                >
+                            </div>
+                        </a>
+                        <a
+                            class="product-card group flex flex-col w-full bg-primary-container rounded-xl p-space-sm transition-transform duration-300 hover:-translate-y-1 shadow-md"
+                            data-category="Shiva"
+                            data-index="6"
+                            data-name="Nataraja Cosmic Dance"
+                            data-path="product-detail"
+                            href="#"
+                        >
+                            <div
+                                class="w-full aspect-[4/5] rounded-lg overflow-hidden bg-surface-container-highest mb-space-sm"
+                            >
+                                <img
+                                    class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                                    data-alt="Intricate white marble sculpture of Shiva Nataraja encircled by a carved prabhamandala ring of flames, poised on a lotus plinth, crisp shadows highlighting artisanal chisel work"
+                                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuCUanSNPXCDOzTSsHr3US5QoGcRya3OltvdZPPQsXUhFNFfg6SCPWP7UkuM_S7Qgk6zzNXBarATVRemXx-xXfCzKMA6n6TYXpzdrfr-lnrTtNE2VOLW5Z9aVahmvDDYIspNW33t5KeCEOhfk6uwcTXa0uWFcO4qcsVvCsjMbBX4Ihx1SBNpckrkzuqrtXBIcgPMFMLqdmkuQV6c9zbJGm_ikRot5Ks9dtJ3U_YgFB0q"
+                                />
+                            </div>
+                            <div
+                                class="flex items-end justify-between gap-2 px-1 pb-1"
+                            >
+                                <div class="min-w-0">
+                                    <p
+                                        class="font-label-md text-label-md uppercase text-secondary-fixed-dim tracking-wider mb-1"
+                                    >
+                                        Hindu Gods · Shiva
+                                    </p>
+                                    <h2
+                                        class="font-headline-sm text-headline-sm text-on-primary truncate"
+                                    >
+                                        Nataraja Cosmic Dance
+                                    </h2>
+                                </div>
+                                <span
+                                    class="material-symbols-outlined text-on-primary-container group-hover:text-secondary-fixed-dim transition-colors text-[20px] shrink-0"
+                                    >arrow_forward</span
+                                >
+                            </div>
+                        </a>
+                        <a
+                            class="product-card group flex flex-col w-full bg-primary-container rounded-xl p-space-sm transition-transform duration-300 hover:-translate-y-1 shadow-md"
+                            data-category="Krishna"
+                            data-index="7"
+                            data-name="Bal Gopal Makhan Chor"
+                            data-path="product-detail"
+                            href="#"
+                        >
+                            <div
+                                class="w-full aspect-[4/5] rounded-lg overflow-hidden bg-surface-container-highest mb-space-sm"
+                            >
+                                <img
+                                    class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                                    data-alt="Charming hand-carved white marble statue of young Bal Krishna crawling with a butter pot, joyful expression and delicate anklets, warm travertine-toned studio lighting"
+                                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuDEBdupMotxZzPZSOrgm2EK9oDvxFDzUntNHkK7JVhfYGvV3Fg5NYu_UHVeYJ9hrJvrCX32YZIGOTvtOsW0qSFGam9PXQEPeTS8txYF7NkyfqdIuIG8X1-Ruh_OTo8h7ZQm5Hy6JxTe7hWh7bUH37C1_mDNI_ifxPF0mRwIKkJ_ZjQbs0F_IBw-NJySEb9LgPYiPh5jdnqI8OUGtSBXjQ0cnycFmmE4sGlplUksnX41"
+                                />
+                            </div>
+                            <div
+                                class="flex items-end justify-between gap-2 px-1 pb-1"
+                            >
+                                <div class="min-w-0">
+                                    <p
+                                        class="font-label-md text-label-md uppercase text-secondary-fixed-dim tracking-wider mb-1"
+                                    >
+                                        Hindu Gods · Krishna
+                                    </p>
+                                    <h2
+                                        class="font-headline-sm text-headline-sm text-on-primary truncate"
+                                    >
+                                        Bal Gopal Makhan Chor
+                                    </h2>
+                                </div>
+                                <span
+                                    class="material-symbols-outlined text-on-primary-container group-hover:text-secondary-fixed-dim transition-colors text-[20px] shrink-0"
+                                    >arrow_forward</span
+                                >
+                            </div>
+                        </a>
+                        <a
+                            class="product-card group flex flex-col w-full bg-primary-container rounded-xl p-space-sm transition-transform duration-300 hover:-translate-y-1 shadow-md"
+                            data-category="Lakshmi"
+                            data-index="8"
+                            data-name="Ashtalakshmi Temple Idol"
+                            data-path="product-detail"
+                            href="#"
+                        >
+                            <div
+                                class="w-full aspect-[4/5] rounded-lg overflow-hidden bg-surface-container-highest mb-space-sm"
+                            >
+                                <img
+                                    class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                                    data-alt="Monumental white Makrana marble statue of Goddess Lakshmi standing on a double lotus, serene gaze and finely etched silk sari folds, gallery-style warm spotlight"
+                                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuDtzascb1QKxLzxliuQd5malb5q06w_hcDrBYT0qacQWPsskFRBNDBDi5gTUNZeAzqkTZ3MoB04XxUheNP6EjCW-0hlNTnn2FJRQV4IsIuakThNdOPsndzxNn_BJUDSzAQaeJLbN0wSlvY8LeKGlVWSvXa3HqfIGu69CsNY0k1UTgAke63BGwS3tFjvzC4Sciq5Q4BYSYzKjRQv-nigYkdjtbRO2UjMagB4YqRWMSCx"
+                                />
+                            </div>
+                            <div
+                                class="flex items-end justify-between gap-2 px-1 pb-1"
+                            >
+                                <div class="min-w-0">
+                                    <p
+                                        class="font-label-md text-label-md uppercase text-secondary-fixed-dim tracking-wider mb-1"
+                                    >
+                                        Hindu Gods · Lakshmi
+                                    </p>
+                                    <h2
+                                        class="font-headline-sm text-headline-sm text-on-primary truncate"
+                                    >
+                                        Ashtalakshmi Temple Idol
+                                    </h2>
+                                </div>
+                                <span
+                                    class="material-symbols-outlined text-on-primary-container group-hover:text-secondary-fixed-dim transition-colors text-[20px] shrink-0"
+                                    >arrow_forward</span
+                                >
+                            </div>
+                        </a>
+                    </div>
+                </section>
+                <script>
+                    (function () {
+                        const pills = document.querySelectorAll(".filter-pill");
+                        const sortSelect =
+                            document.getElementById("sort-select");
+                        const grid = document.getElementById("product-grid");
+                        const countEl =
+                            document.getElementById("product-count");
+                        const cards = Array.from(
+                            grid.querySelectorAll(".product-card"),
+                        );
+
+                        let activeFilter = "All";
+
+                        function updateView() {
+                            const sortVal = sortSelect.value;
+
+                            const sorted = [...cards].sort((a, b) => {
+                                if (sortVal === "az") {
+                                    return a.dataset.name.localeCompare(
+                                        b.dataset.name,
+                                    );
+                                }
+                                if (sortVal === "za") {
+                                    return b.dataset.name.localeCompare(
+                                        a.dataset.name,
+                                    );
+                                }
+                                return (
+                                    Number(a.dataset.index) -
+                                    Number(b.dataset.index)
+                                );
+                            });
+
+                            let visibleCount = 0;
+                            sorted.forEach((card) => {
+                                grid.appendChild(card);
+                                const matches =
+                                    activeFilter === "All" ||
+                                    card.dataset.category === activeFilter;
+                                if (matches) {
+                                    card.classList.remove("hidden");
+                                    visibleCount++;
+                                } else {
+                                    card.classList.add("hidden");
+                                }
+                            });
+
+                            countEl.textContent =
+                                visibleCount === 1
+                                    ? "1 Sculpture"
+                                    : `${visibleCount} Sculptures`;
+                        }
+
+                        pills.forEach((pill) => {
+                            pill.addEventListener("click", () => {
+                                activeFilter = pill.dataset.filter;
+                                pills.forEach((p) => {
+                                    p.classList.remove(
+                                        "bg-secondary-container",
+                                        "text-on-secondary-fixed",
+                                        "shadow-sm",
+                                    );
+                                    p.classList.add(
+                                        "bg-surface-container-high",
+                                        "text-on-surface-variant",
+                                    );
+                                });
+                                pill.classList.remove(
+                                    "bg-surface-container-high",
+                                    "text-on-surface-variant",
+                                );
+                                pill.classList.add(
+                                    "bg-secondary-container",
+                                    "text-on-secondary-fixed",
+                                    "shadow-sm",
+                                );
+                                updateView();
+                            });
+                        });
+
+                        sortSelect.addEventListener("change", updateView);
+                    })();
+                </script>
+            </div>
+        </main>
+        <footer class="w-full bg-surface py-space-lg">
+            <div
+                class="w-full px-space-sm md:px-margin grid grid-cols-1 md:grid-cols-3 gap-gutter"
+            >
+                <div>
+                    <h2
+                        class="font-headline-sm text-headline-sm font-bold text-on-surface"
+                    >
+                        Marble Handicrafts
+                    </h2>
+                </div>
+                <div class="flex flex-col gap-space-xs">
+                    <h3
+                        class="font-label-lg text-label-lg uppercase text-on-surface tracking-wider"
+                    >
+                        HELP &amp; INFO
+                    </h3>
+                    <a
+                        class="font-body-md text-body-md text-on-surface-variant hover:text-on-surface transition-colors"
+                        data-path="about"
+                        href="#"
+                        >About Us</a
+                    ><a
+                        class="font-body-md text-body-md text-on-surface-variant hover:text-on-surface transition-colors"
+                        data-path="terms-conditions"
+                        href="#"
+                        >Terms &amp; Conditions</a
+                    ><a
+                        class="font-body-md text-body-md text-on-surface-variant hover:text-on-surface transition-colors"
+                        data-path="privacy-policy"
+                        href="#"
+                        >Privacy Policy</a
+                    >
+                </div>
+                <div class="flex flex-col gap-space-xs">
+                    <h3
+                        class="font-label-lg text-label-lg uppercase text-on-surface tracking-wider"
+                    >
+                        Get In Touch
+                    </h3>
+                    <p
+                        class="font-body-md text-body-md text-on-surface-variant"
+                    >
+                        Address: Officers enclave, kalwar road, jhotwara,
+                        jaipur, rajasthan, India - 302012
+                    </p>
+                    <p
+                        class="font-body-md text-body-md text-on-surface-variant"
+                    >
+                        Phone: +91-9955995599
+                    </p>
+                    <p
+                        class="font-body-md text-body-md text-on-surface-variant"
+                    >
+                        Email: info@example.in
+                    </p>
+                </div>
+            </div>
+        </footer>
+    </body>
+</html>

@@ -7,8 +7,68 @@
     --color-stone: #e8e0d1;
     --color-bronze: #80643c;
     --color-charcoal: #333333;
+
+    --color-on-surface: #1b1c1a;
+    --color-on-surface-variant: #444748;
+    --color-secondary: #775a1e;
+    --color-secondary-container: #fdd48c;
+    --color-secondary-fixed-dim: #e8c17b;
+    --color-on-secondary-fixed: #271900;
+    --color-surface-container-high: #eae8e5;
+    --color-surface-container-highest: #e4e2df;
+    --color-primary-container: #1c1b1b;
+    --color-on-primary: #ffffff;
+    --color-on-primary-container: #858383;
+
+    /* spacing */
+    --spacing-gutter: 1.5rem;
+    --spacing-margin: 5rem;
+    --spacing-space-xs: 0.5rem;
+    --spacing-space-sm: 1rem;
+    --spacing-space-md: 1.5rem;
+    --spacing-space-lg: 3rem;
+    --spacing-space-xl: 6rem;
+
+    /* typography */
+    --text-body-md: 14px;
+    --text-body-md--line-height: 22px;
+    --text-body-md--font-weight: 400;
+
+    --text-label-md: 12px;
+    --text-label-md--line-height: 16px;
+    --text-label-md--letter-spacing: 0.04em;
+    --text-label-md--font-weight: 500;
+
+    --text-label-lg: 13px;
+    --text-label-lg--line-height: 18px;
+    --text-label-lg--letter-spacing: 0.08em;
+    --text-label-lg--font-weight: 500;
+
+    --text-headline-sm: 22px;
+    --text-headline-sm--line-height: 28px;
+    --text-headline-sm--font-weight: 600;
+
+    --text-headline-lg-mobile: 28px;
+    --text-headline-lg-mobile--line-height: 34px;
+    --text-headline-lg-mobile--letter-spacing: -0.01em;
+    --text-headline-lg-mobile--font-weight: 500;
+
+    --text-headline-lg: 40px;
+    --text-headline-lg--line-height: 48px;
+    --text-headline-lg--letter-spacing: -0.01em;
+    --text-headline-lg--font-weight: 500;
 }
 
-body {
-    font-family: Arial, Helvetica, sans-serif;
+@theme inline {
+    --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
 }
+
+@layer base {
+    body {
+        @apply bg-marble text-body-md text-on-surface;
+    }
+}
+
+/* body {
+    font-family: Arial, Helvetica, sans-serif;
+} */

@@ -1,4 +1,4 @@
-import { CSSProperties, HTMLAttributes, ReactNode } from "react";
+import { CSSProperties, ReactNode } from "react";
 
 // A container that takes html from other components and acts as a parent for width management
 // I want to be able to pass a background and it's styling and handle them here
