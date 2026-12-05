@@ -19,6 +19,9 @@
     --color-primary-container: #1c1b1b;
     --color-on-primary: #ffffff;
     --color-on-primary-container: #858383;
+    --color-surface-container-low: #f5f3f0;
+    --color-surface-container-lowest: #ffffff;
+    --color-outline: #747878;
 
     /* spacing */
     --spacing-gutter: 1.5rem;
@@ -57,6 +60,10 @@
     --text-headline-lg--line-height: 48px;
     --text-headline-lg--letter-spacing: -0.01em;
     --text-headline-lg--font-weight: 500;
+
+    --text-body-lg: 16px;
+    --text-body-lg--line-height: 26px;
+    --text-body-lg--font-weight: 400;
 }
 
 @theme inline {
