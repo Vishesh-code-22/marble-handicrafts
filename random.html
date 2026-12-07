@@ -233,7 +233,8 @@
                         data-active-classes="text-primary font-semibold"
                     >
                         <a
-                            class="font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-colors"
+                            aria-current="page"
+                            class="transition-colors text-primary font-semibold"
                             data-path="home"
                             href="#"
                             >Home</a
@@ -268,516 +269,383 @@
         <main class="w-full pt-16 bg-surface">
             <div class="flex flex-col w-full">
                 <section
-                    class="w-full px-space-sm md:px-margin pt-space-md pb-space-lg"
+                    class="w-full px-space-sm md:px-margin py-space-lg md:py-space-xl flex items-center justify-center"
                 >
-                    <nav
-                        aria-label="Breadcrumb"
-                        class="flex flex-wrap items-center gap-2 font-label-md text-label-md text-on-surface-variant mb-space-md"
-                    >
-                        <a
-                            class="hover:text-on-surface transition-colors"
-                            data-path="home"
-                            href="#"
-                            >Home</a
-                        >
-                        <span class="text-outline">/</span>
-                        <a
-                            class="hover:text-on-surface transition-colors"
-                            data-path="categories"
-                            href="#"
-                            >Categories</a
-                        >
-                        <span class="text-outline">/</span>
-                        <a
-                            class="hover:text-on-surface transition-colors"
-                            data-path="categories"
-                            href="#"
-                            >Buddha Statues</a
-                        >
-                        <span class="text-outline">/</span>
-                        <span class="text-on-surface font-semibold"
-                            >Meditating White Marble Buddha</span
-                        >
-                    </nav>
                     <div
-                        class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg items-start"
+                        class="w-full max-w-5xl grid grid-cols-1 lg:grid-cols-12 gap-gutter items-stretch"
                     >
-                        <div class="lg:col-span-6 flex flex-col gap-space-sm">
+                        <div
+                            class="hidden lg:flex lg:col-span-5 bg-primary-container text-on-primary rounded-xl p-space-lg flex-col justify-between relative overflow-hidden shadow-xl"
+                        >
                             <div
-                                class="relative w-full aspect-[4/5] rounded-xl overflow-hidden bg-primary-container shadow-md"
+                                class="relative z-10 flex flex-col gap-space-sm"
                             >
-                                <img
-                                    class="w-full h-full object-cover transition-opacity duration-300"
-                                    data-alt="A serene, handcrafted Makrana white marble Buddha statue seated in deep meditation pose, illuminated by dramatic chiaroscuro gallery lighting against a deep charcoal-black background. Fine chisel details on the flowing monastic robes, serene facial expression, and polished translucent stone texture."
-                                    id="main-product-image"
-                                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuACEUu1d6Fnblbm365EXnM8V5BgMXpDVVMzyasNhi5YlLbgc1q4zD5B4DOOaMnQERO8xfoIrTsauJQ3fxGDEwDsNm_M4NYUoavP0IZCTOhpk7U4apM8dRHA71bafbq0CufQ9uws6Ek3XpRKjO6pM5wU9DDMkj56RME-t7njeE0BOMPyFCqhxAusrrASG4cEB1smDeCzC4i9W3lIXfFU8midmfEHoeIcUW_dMusDZov9"
-                                />
                                 <span
-                                    class="absolute top-4 left-4 px-3 py-1.5 rounded-full bg-surface/90 backdrop-blur-md font-label-md text-label-md text-on-surface uppercase tracking-wider shadow-sm"
+                                    class="font-label-md text-label-md uppercase tracking-widest text-secondary-fixed-dim"
+                                    >Est. 1975 • Jaipur</span
                                 >
-                                    Hand-Carved · Jaipur
-                                </span>
+                                <h2
+                                    class="font-headline-lg text-headline-lg text-on-primary"
+                                >
+                                    Artisanal Heritage, Curated.
+                                </h2>
+                                <p
+                                    class="font-body-md text-body-md text-primary-fixed-dim"
+                                >
+                                    Secure administrative access for managing
+                                    bespoke marble sculptures, gallery
+                                    collections, and client inquiries.
+                                </p>
                             </div>
                             <div
-                                class="grid grid-cols-4 gap-space-xs md:gap-space-sm"
+                                class="relative z-10 my-space-md rounded-lg overflow-hidden shadow-md aspect-[4/3]"
                             >
-                                <button
-                                    class="thumb-btn group relative aspect-square rounded-lg overflow-hidden bg-primary-container shadow-sm ring-0 focus:outline-none transition-transform duration-200 hover:scale-[1.02]"
-                                    data-thumb="0"
-                                    type="button"
+                                <img
+                                    class="w-full h-full object-cover"
+                                    data-alt="Close-up studio photograph of a hand-carved white Makrana marble lotus sculpture resting on a dark charcoal plinth, dramatic warm directional gallery lighting, subtle stone veining, artisanal minimalist aesthetic, high contrast."
+                                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuDCwHmJHXdbjlPniAY1nmfmTcQfFawhTb022sbeKya9d4HU_xGHbvj1o186av3Kcj5z0_LrjxR6-A6MKnA1rKg07sLiXpiEucjfZUiSzISyyrm2TnhJlotFgEW81WqxU5TQnwS8lfBkQj_1C_LS3UWQHpq4JRlERQkBodbkn2fVxKwsF6wYBYwT1hDkOBWYfMEJy1urQ6OWtQkv9OWNNHCAUfxBAi116JGVBu-d1X2J"
+                                />
+                            </div>
+                            <div
+                                class="relative z-10 flex items-center justify-between pt-space-sm"
+                            >
+                                <div class="flex items-center gap-space-xs">
+                                    <span
+                                        class="material-symbols-outlined text-secondary-fixed-dim text-[18px]"
+                                        >verified_user</span
+                                    >
+                                    <span
+                                        class="font-label-md text-label-md text-primary-fixed"
+                                        >Encrypted Session</span
+                                    >
+                                </div>
+                                <span
+                                    class="font-label-md text-label-md text-on-primary-container"
+                                    >v2.4</span
                                 >
-                                    <img
-                                        class="w-full h-full object-cover"
-                                        data-alt="Front view of a handcrafted Makrana white marble meditating Buddha statue in dramatic studio lighting against a dark background, showcasing symmetrical lotus posture and calm expression."
-                                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuDtiEYpVeobnLwYCsWhzbHgzHpjNVmZ1Id43yymhYvwX01gnlj62ZMir5p2cYY8eAsyY_cxftPR1Je7_qvHxVqz0zPVCDbmzbY-jx84x77b7Z6dFDJvfX5qNu52ka2ESQYn3Hgm9I9ZDf2_cF6rofsoAEnOPs-40HKHUoj6kXhCMNIfVeP8Sw7HPSaFeOfOFzuWgMuzT3oXd0-NOngC9aVPoarN0UttBT2dyq6E8VkO"
-                                    />
-                                </button>
-                                <button
-                                    class="thumb-btn group relative aspect-square rounded-lg overflow-hidden bg-primary-container opacity-70 hover:opacity-100 shadow-sm focus:outline-none transition-all duration-200 hover:scale-[1.02]"
-                                    data-thumb="1"
-                                    type="button"
-                                >
-                                    <img
-                                        class="w-full h-full object-cover"
-                                        data-alt="Close-up macro detail of the carved white marble Buddha face and ushnisha hair curls, highlighting smooth hand-polished Makrana stone grain and peaceful half-closed eyes."
-                                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuColZ7CYZwM50goJaU_yOFKT8yjejTxh0IoF60plOWz0U4kImRlrJvY7q-jQjak_Mv65SR2m3WOnGUbKhY7RaR46CGzVLC06zbvR6eVVUaMZyyx7ieDU7fsKYkBDSR0sgdPwZ6_FcRfwuiBUsFq8wm1POmrH9oAI3319sXsAsTc9lNRoRWnld916pVJEfWiPfaJfi-7HD8JhaS0jDF549rP1FSX2uLs1LZQ8uMp0w6K"
-                                    />
-                                </button>
-                                <button
-                                    class="thumb-btn group relative aspect-square rounded-lg overflow-hidden bg-primary-container opacity-70 hover:opacity-100 shadow-sm focus:outline-none transition-all duration-200 hover:scale-[1.02]"
-                                    data-thumb="2"
-                                    type="button"
-                                >
-                                    <img
-                                        class="w-full h-full object-cover"
-                                        data-alt="Side profile view of a white marble meditating Buddha sculpture showing intricate drapery folds along the shoulder and back, lit with warm directional gallery light."
-                                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuAkIiOABdtJyC-zVvKvIs5D6fnZJcprqE39mzBne1v9LA1KX9b97m2tojaXn5Sskww2Poc0RLGMM4fFI_qa0ZXCxeFsChyQ1jEhPFTY4gGFERlM01Kc-VQOBOisvcJlPA2NLiZvu4NNcP0Xv6_1i0TOTe3mdHbPiZ1WvL_4KP1MlzE9PXYZXGWx76ZKlRJULa73QvTLMPL-Ty_d7ly9TNU5udMWRF_hZGdOH29MhYtx"
-                                    />
-                                </button>
-                                <button
-                                    class="thumb-btn group relative aspect-square rounded-lg overflow-hidden bg-primary-container opacity-70 hover:opacity-100 shadow-sm focus:outline-none transition-all duration-200 hover:scale-[1.02]"
-                                    data-thumb="3"
-                                    type="button"
-                                >
-                                    <img
-                                        class="w-full h-full object-cover"
-                                        data-alt="White marble Buddha statue styled in a tranquil minimalist courtyard sanctuary with warm travertine stone walls, soft morning sunlight, and subtle greenery."
-                                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuCtjYgqEVtmSUeiO_CD3nOjnLukGYTMCTL_gohl7t3Yg6MwG4zJuL3T7B1tfHpzBgH3pHfgCHO99Tl6rkQVI2eZA6I29TIep1GhYp-mQdtcSJo5o_HVbqH7Ye_4OV3Wptw1uKgjzrox5lHoLKoEBDwpf55aUl_6otK3nekPYV1sZSI80CED2FrA6z__PJA7HqIcao99_RKMwUKscQf_nXL0_AmF7DS1rXLKZSKD34yw"
-                                    />
-                                </button>
                             </div>
                         </div>
                         <div
-                            class="lg:col-span-6 flex flex-col gap-space-md lg:pl-space-md"
+                            class="lg:col-span-7 bg-surface-container-lowest rounded-xl p-space-md md:p-space-lg shadow-md flex flex-col justify-center"
                         >
-                            <div class="flex flex-col gap-space-xs">
-                                <p
-                                    class="font-label-lg text-label-lg uppercase text-secondary tracking-widest"
-                                >
-                                    Buddha Statues · Meditation Poses
-                                </p>
-                                <h1
-                                    class="font-headline-lg text-headline-lg text-on-surface uppercase tracking-tight"
-                                >
-                                    Meditating White Marble Buddha
-                                </h1>
+                            <div
+                                class="w-full max-w-md mx-auto flex flex-col gap-space-md"
+                            >
+                                <div class="flex flex-col gap-space-xs">
+                                    <div class="flex items-center gap-space-xs">
+                                        <span
+                                            class="w-2 h-2 rounded-full bg-secondary"
+                                        ></span>
+                                        <span
+                                            class="font-label-lg text-label-lg uppercase text-secondary"
+                                            >Administrative Access</span
+                                        >
+                                    </div>
+                                    <h1
+                                        class="font-headline-sm text-headline-sm text-on-surface"
+                                    >
+                                        Marble Handicrafts — Admin Portal
+                                    </h1>
+                                    <p
+                                        class="font-body-md text-body-md text-on-surface-variant"
+                                    >
+                                        Enter your studio credentials to access
+                                        the management console.
+                                    </p>
+                                </div>
                                 <div
-                                    class="flex flex-wrap items-center gap-space-sm pt-1"
+                                    class="hidden bg-error-container text-on-error-container rounded-lg p-space-sm flex items-start gap-space-xs transition-all"
+                                    id="error-banner"
+                                    role="alert"
                                 >
                                     <span
-                                        class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-surface-container-high font-label-md text-label-md text-on-surface"
+                                        class="material-symbols-outlined text-[20px] shrink-0 mt-0.5"
+                                        >error</span
+                                    >
+                                    <div
+                                        class="flex flex-col gap-0.5 min-w-0 flex-1"
                                     >
                                         <span
-                                            class="material-symbols-outlined text-[16px] text-secondary"
-                                            >diamond</span
+                                            class="font-label-lg text-label-lg"
+                                            >Authentication Failed</span
                                         >
-                                        Makrana White Marble
-                                    </span>
-                                    <span
-                                        class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-surface-container-high font-label-md text-label-md text-on-surface-variant"
-                                    >
-                                        ID: MH-BUD-104
-                                    </span>
-                                </div>
-                            </div>
-                            <p
-                                class="font-body-lg text-body-lg text-on-surface-variant"
-                            >
-                                Carved from a single block of luminous Makrana
-                                white marble by master artisans in Jaipur, this
-                                Dhyana Mudra Buddha embodies stillness and
-                                timeless devotion. Every fold of the monastic
-                                robe and the serene, balanced proportions are
-                                shaped entirely by hand, bringing quiet
-                                sanctuary energy to meditation rooms,
-                                courtyards, and architectural interiors.
-                            </p>
-                            <div class="flex flex-col gap-space-xs pt-2">
-                                <div class="flex items-center justify-between">
-                                    <span
-                                        class="font-label-lg text-label-lg uppercase text-on-surface"
-                                        >Select Size</span
-                                    >
-                                    <span
-                                        class="font-label-md text-label-md text-secondary"
-                                        id="selected-size-label"
-                                        >18 inches</span
-                                    >
-                                </div>
-                                <div
-                                    class="flex flex-wrap gap-2.5"
-                                    id="size-selector"
-                                >
-                                    <button
-                                        class="size-btn px-4 py-2.5 rounded-lg bg-surface-container-low text-on-surface font-label-lg text-label-lg transition-all duration-200 hover:bg-surface-container-high"
-                                        data-size="12 inches"
-                                        type="button"
-                                    >
-                                        12 inches
-                                    </button>
-                                    <button
-                                        class="size-btn px-4 py-2.5 rounded-lg bg-secondary-fixed-dim text-on-secondary-fixed font-label-lg text-label-lg font-semibold shadow-sm transition-all duration-200"
-                                        data-size="18 inches"
-                                        type="button"
-                                    >
-                                        18 inches
-                                    </button>
-                                    <button
-                                        class="size-btn px-4 py-2.5 rounded-lg bg-surface-container-low text-on-surface font-label-lg text-label-lg transition-all duration-200 hover:bg-surface-container-high"
-                                        data-size="24 inches"
-                                        type="button"
-                                    >
-                                        24 inches
-                                    </button>
-                                    <button
-                                        class="size-btn px-4 py-2.5 rounded-lg bg-surface-container-low text-on-surface font-label-lg text-label-lg transition-all duration-200 hover:bg-surface-container-high"
-                                        data-size="36 inches"
-                                        type="button"
-                                    >
-                                        36 inches
-                                    </button>
-                                    <button
-                                        class="size-btn px-4 py-2.5 rounded-lg bg-surface-container-low text-on-surface font-label-lg text-label-lg transition-all duration-200 hover:bg-surface-container-high"
-                                        data-size="Custom Size"
-                                        type="button"
-                                    >
-                                        Custom Size
-                                    </button>
-                                </div>
-                            </div>
-                            <div
-                                class="p-space-md rounded-xl bg-surface-container-low flex flex-col gap-space-sm"
-                            >
-                                <div class="flex items-center justify-between">
-                                    <span
-                                        class="font-label-lg text-label-lg uppercase text-on-surface"
-                                        >Request Direct Quotation</span
-                                    >
-                                    <span
-                                        class="font-label-md text-label-md text-on-surface-variant"
-                                        >Bespoke &amp; Global Shipping</span
-                                    >
-                                </div>
-                                <div
-                                    class="grid grid-cols-1 sm:grid-cols-2 gap-space-sm"
-                                >
-                                    <div class="flex flex-col gap-1">
-                                        <label
-                                            class="font-label-md text-label-md text-on-surface-variant"
-                                            for="customer-name"
-                                            >Your Name</label
+                                        <span
+                                            class="font-body-md text-body-md"
+                                            id="error-message"
+                                            >Please enter a valid email address
+                                            and password.</span
                                         >
-                                        <input
-                                            class="w-full px-3.5 py-2.5 rounded-lg bg-surface-container-lowest text-on-surface font-body-md text-body-md placeholder:text-outline focus:outline-none shadow-sm"
-                                            id="customer-name"
-                                            placeholder="e.g. Aarav Sharma"
-                                            type="text"
-                                        />
                                     </div>
-                                    <div class="flex flex-col gap-1">
-                                        <label
-                                            class="font-label-md text-label-md text-on-surface-variant"
-                                            for="customer-phone"
-                                            >Phone / WhatsApp</label
+                                    <button
+                                        aria-label="Dismiss error"
+                                        class="text-on-error-container hover:opacity-75 transition-opacity shrink-0"
+                                        id="dismiss-error"
+                                        type="button"
+                                    >
+                                        <span
+                                            class="material-symbols-outlined text-[18px]"
+                                            >close</span
                                         >
-                                        <input
-                                            class="w-full px-3.5 py-2.5 rounded-lg bg-surface-container-lowest text-on-surface font-body-md text-body-md placeholder:text-outline focus:outline-none shadow-sm"
-                                            id="customer-phone"
-                                            placeholder="+91 98765 43210"
-                                            type="tel"
-                                        />
+                                    </button>
+                                </div>
+                                <div
+                                    class="hidden bg-secondary-container text-on-secondary-container rounded-lg p-space-sm flex items-start gap-space-xs transition-all"
+                                    id="success-banner"
+                                    role="status"
+                                >
+                                    <span
+                                        class="material-symbols-outlined text-[20px] shrink-0 mt-0.5"
+                                        >check_circle</span
+                                    >
+                                    <div
+                                        class="flex flex-col gap-0.5 min-w-0 flex-1"
+                                    >
+                                        <span
+                                            class="font-label-lg text-label-lg"
+                                            >Credentials Verified</span
+                                        >
+                                        <span class="font-body-md text-body-md"
+                                            >Redirecting to Marble Handicrafts
+                                            Studio Console...</span
+                                        >
                                     </div>
                                 </div>
-                                <button
-                                    class="w-full mt-1 px-6 py-3.5 rounded-lg bg-secondary-fixed-dim hover:bg-secondary-container text-on-secondary-fixed font-label-lg text-label-lg uppercase font-semibold flex items-center justify-center gap-2.5 shadow-sm transition-all duration-200"
-                                    id="whatsapp-enquiry-btn"
-                                    type="button"
+                                <form
+                                    class="flex flex-col gap-space-md"
+                                    id="admin-login-form"
+                                    novalidate=""
                                 >
-                                    <span
-                                        class="material-symbols-outlined text-[20px]"
-                                        >chat</span
+                                    <div class="flex flex-col gap-space-xs">
+                                        <label
+                                            class="font-label-lg text-label-lg text-on-surface"
+                                            for="admin-email"
+                                            >Email Address</label
+                                        >
+                                        <div class="relative flex items-center">
+                                            <span
+                                                class="material-symbols-outlined text-on-surface-variant text-[20px] absolute left-3.5 pointer-events-none"
+                                                >mail</span
+                                            >
+                                            <input
+                                                autocomplete="email"
+                                                class="w-full bg-surface-container-low text-on-surface placeholder:text-on-surface-variant/60 font-body-md text-body-md rounded-lg pl-11 pr-4 py-3.5 focus:outline-none focus:bg-surface-container transition-colors"
+                                                id="admin-email"
+                                                name="email"
+                                                placeholder="curator@marblehandicrafts.in"
+                                                required=""
+                                                type="email"
+                                            />
+                                        </div>
+                                    </div>
+                                    <div class="flex flex-col gap-space-xs">
+                                        <div
+                                            class="flex items-center justify-between"
+                                        >
+                                            <label
+                                                class="font-label-lg text-label-lg text-on-surface"
+                                                for="admin-password"
+                                                >Password</label
+                                            >
+                                            <button
+                                                class="font-label-md text-label-md text-secondary hover:text-on-surface transition-colors"
+                                                id="forgot-password-btn"
+                                                type="button"
+                                            >
+                                                Forgot password?
+                                            </button>
+                                        </div>
+                                        <div class="relative flex items-center">
+                                            <span
+                                                class="material-symbols-outlined text-on-surface-variant text-[20px] absolute left-3.5 pointer-events-none"
+                                                >lock</span
+                                            >
+                                            <input
+                                                autocomplete="current-password"
+                                                class="w-full bg-surface-container-low text-on-surface placeholder:text-on-surface-variant/60 font-body-md text-body-md rounded-lg pl-11 pr-12 py-3.5 focus:outline-none focus:bg-surface-container transition-colors"
+                                                id="admin-password"
+                                                name="password"
+                                                placeholder="Enter your password"
+                                                required=""
+                                                type="password"
+                                            />
+                                            <button
+                                                aria-label="Show password"
+                                                class="absolute right-3.5 text-on-surface-variant hover:text-on-surface transition-colors flex items-center justify-center"
+                                                id="toggle-password"
+                                                type="button"
+                                            >
+                                                <span
+                                                    class="material-symbols-outlined text-[20px]"
+                                                    id="toggle-password-icon"
+                                                    >visibility</span
+                                                >
+                                            </button>
+                                        </div>
+                                    </div>
+                                    <div
+                                        class="flex items-center justify-between pt-1"
                                     >
-                                    <span>Enquire on WhatsApp</span>
-                                    <span>→</span>
-                                </button>
-                                <p
-                                    class="hidden font-label-md text-label-md text-secondary text-center pt-1"
-                                    id="enquiry-feedback"
-                                ></p>
-                            </div>
-                            <div class="grid grid-cols-3 gap-space-sm pt-2">
+                                        <label
+                                            class="flex items-center gap-space-xs cursor-pointer select-none"
+                                        >
+                                            <input
+                                                class="w-4 h-4 accent-secondary rounded cursor-pointer"
+                                                id="remember-device"
+                                                type="checkbox"
+                                            />
+                                            <span
+                                                class="font-body-md text-body-md text-on-surface-variant"
+                                                >Keep this device signed
+                                                in</span
+                                            >
+                                        </label>
+                                    </div>
+                                    <button
+                                        class="w-full bg-primary text-on-primary hover:bg-primary-container font-label-lg text-label-lg uppercase tracking-wider rounded-lg py-3.5 px-6 flex items-center justify-center gap-space-xs shadow-sm hover:shadow-md transition-all disabled:opacity-60 disabled:cursor-not-allowed"
+                                        id="sign-in-btn"
+                                        type="submit"
+                                    >
+                                        <span
+                                            class="hidden animate-spin material-symbols-outlined text-[18px]"
+                                            id="btn-spinner"
+                                            >progress_activity</span
+                                        >
+                                        <span id="btn-text">Sign In</span>
+                                        <span
+                                            class="material-symbols-outlined text-[18px]"
+                                            id="btn-arrow"
+                                            >arrow_forward</span
+                                        >
+                                    </button>
+                                </form>
                                 <div
-                                    class="p-3 rounded-lg bg-surface-container-low flex flex-col gap-1"
+                                    class="pt-space-sm flex items-center justify-between text-on-surface-variant"
                                 >
-                                    <span
-                                        class="material-symbols-outlined text-[20px] text-secondary"
-                                        >verified</span
+                                    <span class="font-label-md text-label-md"
+                                        >Protected by Studio Auth</span
                                     >
-                                    <span
-                                        class="font-label-md text-label-md text-on-surface font-semibold"
-                                        >100% Natural Stone</span
+                                    <button
+                                        class="font-label-md text-label-md text-on-surface-variant hover:text-on-surface underline transition-colors"
+                                        id="demo-error-trigger"
+                                        type="button"
                                     >
-                                </div>
-                                <div
-                                    class="p-3 rounded-lg bg-surface-container-low flex flex-col gap-1"
-                                >
-                                    <span
-                                        class="material-symbols-outlined text-[20px] text-secondary"
-                                        >handyman</span
-                                    >
-                                    <span
-                                        class="font-label-md text-label-md text-on-surface font-semibold"
-                                        >Jaipur Artisans</span
-                                    >
-                                </div>
-                                <div
-                                    class="p-3 rounded-lg bg-surface-container-low flex flex-col gap-1"
-                                >
-                                    <span
-                                        class="material-symbols-outlined text-[20px] text-secondary"
-                                        >local_shipping</span
-                                    >
-                                    <span
-                                        class="font-label-md text-label-md text-on-surface font-semibold"
-                                        >Crated Delivery</span
-                                    >
+                                        Preview Error State
+                                    </button>
                                 </div>
                             </div>
                         </div>
-                    </div>
-                </section>
-                <section
-                    class="w-full px-space-sm md:px-margin py-space-xl bg-surface-container-low"
-                >
-                    <div
-                        class="flex flex-col md:flex-row md:items-end justify-between gap-space-sm mb-space-lg"
-                    >
-                        <div class="flex flex-col gap-space-xs">
-                            <p
-                                class="font-label-lg text-label-lg uppercase text-secondary tracking-widest"
-                            >
-                                Curated Pairings
-                            </p>
-                            <h2
-                                class="font-headline-lg text-headline-lg text-on-surface uppercase"
-                            >
-                                Related Products
-                            </h2>
-                        </div>
-                        <a
-                            class="inline-flex items-center gap-2 font-label-lg text-label-lg uppercase text-on-surface hover:text-secondary transition-colors"
-                            data-path="categories"
-                            href="#"
-                        >
-                            <span>View All Sculptures</span>
-                            <span>→</span>
-                        </a>
-                    </div>
-                    <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
-                        <a
-                            class="group flex flex-col p-4 rounded-xl bg-primary-container text-on-primary shadow-md transition-transform duration-300 hover:-translate-y-1"
-                            href="#"
-                        >
-                            <div
-                                class="w-full aspect-[4/5] rounded-lg overflow-hidden bg-surface-container-highest mb-4"
-                            >
-                                <img
-                                    class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
-                                    data-alt="A standing white marble Blessing Buddha statue in Abhaya Mudra pose, photographed in dramatic chiaroscuro lighting against a deep black background, showcasing fine robe pleats and serene expression."
-                                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuDe1E-6rdLtm83YENZMCQk2LT4irwBc6E798bgNL9kQ3OBNTZyzR0Ug4V9_libBN9yCZYBjpGMAsKlAvCni1e_LvlNpR9whZfmhHnelht4qOwWQvGFTONw8Ms5Kv5m0zCe1cHs493UA8tuxN9K8-BgBOUBfvmMK_VOjRkZz3BCQUajSWVInNaHIX2c3dQ4wq_s8-R9iO5sSXvxd2s11LHe7kpFCYaetBzaHH_i7jdH7"
-                                />
-                            </div>
-                            <span
-                                class="font-label-md text-label-md uppercase text-secondary-fixed-dim tracking-wider"
-                                >Buddha Statues</span
-                            >
-                            <h3
-                                class="font-headline-sm text-headline-sm text-on-primary mt-1"
-                            >
-                                Abhaya Mudra Standing Buddha
-                            </h3>
-                        </a>
-                        <a
-                            class="group flex flex-col p-4 rounded-xl bg-primary-container text-on-primary shadow-md transition-transform duration-300 hover:-translate-y-1"
-                            href="#"
-                        >
-                            <div
-                                class="w-full aspect-[4/5] rounded-lg overflow-hidden bg-surface-container-highest mb-4"
-                            >
-                                <img
-                                    class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
-                                    data-alt="A reclining Nirvana Buddha sculpture carved from smooth white Makrana marble, resting peacefully on a carved stone plinth with warm directional gallery lighting and dark shadows."
-                                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuAeyRe2M06hSfCiyvw18fHne0YnlxVzNBSr53YDB5Ea_1rQu14TBlQVgXtvfUX-bif_ZvVJq5iXqaCTfynjduLBliBfY9zxdlmGdQk1fkWI162y5oMk-jV5gnVs63ZHyOQlgI2VZsI7Y6WCwSxNQ-dPT_U7XUNLI5iBfx0ETc7MpUhUephc6JERVdOB9IIhpjeNjVJHwBSSINDWeQ67DgTj3whIPaqywz-3uCyicpsD"
-                                />
-                            </div>
-                            <span
-                                class="font-label-md text-label-md uppercase text-secondary-fixed-dim tracking-wider"
-                                >Buddha Statues</span
-                            >
-                            <h3
-                                class="font-headline-sm text-headline-sm text-on-primary mt-1"
-                            >
-                                Reclining Nirvana Buddha
-                            </h3>
-                        </a>
-                        <a
-                            class="group flex flex-col p-4 rounded-xl bg-primary-container text-on-primary shadow-md transition-transform duration-300 hover:-translate-y-1"
-                            href="#"
-                        >
-                            <div
-                                class="w-full aspect-[4/5] rounded-lg overflow-hidden bg-surface-container-highest mb-4"
-                            >
-                                <img
-                                    class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
-                                    data-alt="An intricately carved white marble Buddha head sculpture mounted on a minimalist black stone pedestal, lit softly from the side to emphasize the serene brow and curled hair."
-                                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuBHZGKb2l317e7L1MS1M0QOmXhKniPGs4cFMuJOtLdwATmLUnSuV6h3AObOekkBXYUbrr4hWgF8Ddlfgb-uUh9YhVfIBXxaQYhNpDZqFanAqlZ8VlOpWEvFq_RA9i-U7zUZ6HoVIh8e-a-M6-Q7jBnBRndOfwNIZ0j_b1BIq6H1EXobq5wObWKDZRGA1KPtl25mRaHa2YYtGB1pnWb8lDVXkUl71ndrstC9beUrRoOO"
-                                />
-                            </div>
-                            <span
-                                class="font-label-md text-label-md uppercase text-secondary-fixed-dim tracking-wider"
-                                >Home &amp; Garden Decor</span
-                            >
-                            <h3
-                                class="font-headline-sm text-headline-sm text-on-primary mt-1"
-                            >
-                                Serene Buddha Head Bust
-                            </h3>
-                        </a>
                     </div>
                 </section>
             </div>
             <script>
                 (function () {
-                    const mainImg =
-                        document.getElementById("main-product-image");
-                    const thumbBtns = document.querySelectorAll(".thumb-btn");
-                    const sizeBtns = document.querySelectorAll(".size-btn");
-                    const selectedSizeLabel = document.getElementById(
-                        "selected-size-label",
+                    const form = document.getElementById("admin-login-form");
+                    const emailInput = document.getElementById("admin-email");
+                    const passwordInput =
+                        document.getElementById("admin-password");
+                    const togglePasswordBtn =
+                        document.getElementById("toggle-password");
+                    const togglePasswordIcon = document.getElementById(
+                        "toggle-password-icon",
                     );
-                    const whatsappBtn = document.getElementById(
-                        "whatsapp-enquiry-btn",
+                    const errorBanner = document.getElementById("error-banner");
+                    const errorMessage =
+                        document.getElementById("error-message");
+                    const dismissErrorBtn =
+                        document.getElementById("dismiss-error");
+                    const successBanner =
+                        document.getElementById("success-banner");
+                    const signInBtn = document.getElementById("sign-in-btn");
+                    const btnSpinner = document.getElementById("btn-spinner");
+                    const btnText = document.getElementById("btn-text");
+                    const btnArrow = document.getElementById("btn-arrow");
+                    const demoErrorTrigger =
+                        document.getElementById("demo-error-trigger");
+                    const forgotPasswordBtn = document.getElementById(
+                        "forgot-password-btn",
                     );
-                    const feedbackEl =
-                        document.getElementById("enquiry-feedback");
 
-                    let currentSize = "18 inches";
-
-                    thumbBtns.forEach((btn) => {
-                        btn.addEventListener("click", () => {
-                            const img = btn.querySelector("img");
-                            if (img && mainImg) {
-                                mainImg.style.opacity = "0.4";
-                                setTimeout(() => {
-                                    mainImg.src = img.src;
-                                    mainImg.setAttribute(
-                                        "data-alt",
-                                        img.getAttribute("data-alt") || "",
-                                    );
-                                    mainImg.style.opacity = "1";
-                                }, 150);
-                            }
-                            thumbBtns.forEach((b) => {
-                                b.classList.add("opacity-70");
-                                b.classList.remove("opacity-100");
-                            });
-                            btn.classList.remove("opacity-70");
-                            btn.classList.add("opacity-100");
-                        });
-                    });
-
-                    sizeBtns.forEach((btn) => {
-                        btn.addEventListener("click", () => {
-                            currentSize =
-                                btn.getAttribute("data-size") || "18 inches";
-                            if (selectedSizeLabel) {
-                                selectedSizeLabel.textContent = currentSize;
-                            }
-                            sizeBtns.forEach((b) => {
-                                b.classList.remove(
-                                    "bg-secondary-fixed-dim",
-                                    "text-on-secondary-fixed",
-                                    "font-semibold",
-                                    "shadow-sm",
-                                );
-                                b.classList.add(
-                                    "bg-surface-container-low",
-                                    "text-on-surface",
-                                );
-                            });
-                            btn.classList.remove(
-                                "bg-surface-container-low",
-                                "text-on-surface",
-                            );
-                            btn.classList.add(
-                                "bg-secondary-fixed-dim",
-                                "text-on-secondary-fixed",
-                                "font-semibold",
-                                "shadow-sm",
-                            );
-                        });
-                    });
-
-                    if (whatsappBtn) {
-                        whatsappBtn.addEventListener("click", () => {
-                            const nameInput =
-                                document.getElementById("customer-name");
-                            const phoneInput =
-                                document.getElementById("customer-phone");
-                            const customerName =
-                                nameInput && nameInput.value.trim()
-                                    ? nameInput.value.trim()
-                                    : "Guest";
-                            const customerPhone =
-                                phoneInput && phoneInput.value.trim()
-                                    ? phoneInput.value.trim()
-                                    : "Not provided";
-
-                            const message = [
-                                "Hello Marble Handicrafts,",
-                                "I would like to enquire about:",
-                                "• Product ID: MH-BUD-104",
-                                "• Product: Meditating White Marble Buddha",
-                                "• Selected Size: " + currentSize,
-                                "• Name: " + customerName,
-                                "• Phone: " + customerPhone,
-                                "• Source: Product Detail Page",
-                            ].join("\n");
-
-                            const waUrl =
-                                "https://wa.me/919955995599?text=" +
-                                encodeURIComponent(message);
-                            window.open(waUrl, "_blank", "noopener,noreferrer");
-
-                            if (feedbackEl) {
-                                feedbackEl.textContent =
-                                    "Opening WhatsApp enquiry for " +
-                                    currentSize +
-                                    " (ID: MH-BUD-104)...";
-                                feedbackEl.classList.remove("hidden");
-                            }
-                        });
+                    function showError(msg) {
+                        successBanner.classList.add("hidden");
+                        errorMessage.textContent = msg;
+                        errorBanner.classList.remove("hidden");
                     }
+
+                    function hideError() {
+                        errorBanner.classList.add("hidden");
+                    }
+
+                    function setLoading(isLoading) {
+                        signInBtn.disabled = isLoading;
+                        if (isLoading) {
+                            btnSpinner.classList.remove("hidden");
+                            btnArrow.classList.add("hidden");
+                            btnText.textContent = "Signing In...";
+                        } else {
+                            btnSpinner.classList.add("hidden");
+                            btnArrow.classList.remove("hidden");
+                            btnText.textContent = "Sign In";
+                        }
+                    }
+
+                    togglePasswordBtn.addEventListener("click", function () {
+                        const isPassword = passwordInput.type === "password";
+                        passwordInput.type = isPassword ? "text" : "password";
+                        togglePasswordIcon.textContent = isPassword
+                            ? "visibility_off"
+                            : "visibility";
+                        togglePasswordBtn.setAttribute(
+                            "aria-label",
+                            isPassword ? "Hide password" : "Show password",
+                        );
+                    });
+
+                    dismissErrorBtn.addEventListener("click", hideError);
+
+                    demoErrorTrigger.addEventListener("click", function () {
+                        showError(
+                            "Invalid administrator credentials. Please verify your email and password.",
+                        );
+                    });
+
+                    forgotPasswordBtn.addEventListener("click", function () {
+                        showError(
+                            "Password resets are handled by the Jaipur studio administrator. Contact info@example.in.",
+                        );
+                    });
+
+                    form.addEventListener("submit", function (e) {
+                        e.preventDefault();
+                        hideError();
+
+                        const email = emailInput.value.trim();
+                        const password = passwordInput.value;
+                        const emailValid = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(
+                            email,
+                        );
+
+                        if (!emailValid) {
+                            showError(
+                                "Please enter a valid administrator email address.",
+                            );
+                            emailInput.focus();
+                            return;
+                        }
+
+                        if (!password || password.length < 6) {
+                            showError(
+                                "Password must be at least 6 characters long.",
+                            );
+                            passwordInput.focus();
+                            return;
+                        }
+
+                        setLoading(true);
+                        setTimeout(function () {
+                            setLoading(false);
+                            successBanner.classList.remove("hidden");
+                        }, 1400);
+                    });
                 })();
             </script>
         </main>

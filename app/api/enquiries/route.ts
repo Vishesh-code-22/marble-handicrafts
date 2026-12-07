@@ -1,4 +1,7 @@
 import connectDB from "@/lib/mongodb";
+import { errorResponse } from "@/lib/utils/response";
+import { validateRequest } from "@/lib/utils/validateRequest";
+import { isNonEmptyString, isRecord } from "@/lib/utils/validation";
 import Enquiry from "@/models/Enquiry";
 import Product, { CATEGORIES, type CategoryType } from "@/models/Product";
 
@@ -11,14 +14,6 @@ type EnquiryPayload = {
     customerPhone: string;
 };
 
-function isRecord(value: unknown): value is Record<string, unknown> {
-    return typeof value === "object" && value !== null && !Array.isArray(value);
-}
-
-function isNonEmptyString(value: unknown): value is string {
-    return typeof value === "string" && value.trim().length > 0;
-}
-
 function isCategory(value: unknown): value is CategoryType {
     return (
         typeof value === "string" &&
@@ -26,29 +21,10 @@ function isCategory(value: unknown): value is CategoryType {
     );
 }
 
-function errorResponse(message: string, status: number) {
-    return Response.json({ error: message }, { status });
-}
-
 export async function POST(request: Request) {
-    // This endpoint expects the JSON body sent by the enquiry form.
-    if (!request.headers.get("content-type")?.includes("application/json")) {
-        return errorResponse("Content-Type must be application/json.", 415);
-    }
-
-    // Invalid JSON cannot be used as an enquiry, so report it as a client error.
-    let body: unknown;
-    try {
-        body = await request.json();
-    } catch (error: unknown) {
-        const message =
-            error instanceof Error ? error.message : "Invalid JSON body";
-        return errorResponse(message, 400);
-    }
-
-    // Check the whole request is an object before reading any of its fields.
-    if (!isRecord(body)) {
-        return errorResponse("Request body must be a JSON object.", 400);
+    const result = await validateRequest(request);
+    if (!result.success) {
+        return result.response;
     }
 
     const {
@@ -58,7 +34,7 @@ export async function POST(request: Request) {
         size,
         customerName,
         customerPhone,
-    } = body;
+    } = result.data;
 
     // All required text fields must be strings and cannot be blank.
     if (!isNonEmptyString(productName)) {
