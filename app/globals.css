@@ -75,6 +75,26 @@
     --text-body-lg: 16px;
     --text-body-lg--line-height: 26px;
     --text-body-lg--font-weight: 400;
+
+    --text-display-lg: 64px;
+    --text-display-lg--line-height: 72px;
+    --text-display-lg--letter-spacing: -0.02em;
+    --text-display-lg--font-weight: 400;
+
+    --text-display-lg-mobile: 40px;
+    --text-display-lg-mobile--line-height: 46px;
+    --text-display-lg-mobile--letter-spacing: -0.02em;
+    --text-display-lg-mobile--font-weight: 400;
+
+    --text-title-md: 16px;
+    --text-title-md--line-height: 24px;
+    --text-title-md--letter-spacing: 0.06em;
+    --text-title-md--font-weight: 500;
+
+    --text-headline-md: 28px;
+    --text-headline-md--line-height: 36px;
+    --text-headline-md--letter-spacing: 0.08em;
+    --text-headline-md--font-weight: 600;
 }
 
 @theme inline {

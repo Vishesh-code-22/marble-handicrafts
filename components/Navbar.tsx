@@ -17,10 +17,10 @@ export default function Navbar() {
                         <a href="#">Home</a>
                     </li>
                     <li>
-                        <a href="#">Categories</a>
+                        <Link href="/products">Categories</Link>
                     </li>
                     <li>
-                        <a href="#">About</a>
+                        <Link href="/about">About</Link>
                     </li>
                     <li>
                         <a href="#">Contact</a>
