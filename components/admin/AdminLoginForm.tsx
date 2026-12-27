@@ -1,5 +1,6 @@
 "use client";
 
+import { readErrorMessage } from "@/lib/utils/readErrorMessage";
 import {
     ArrowRight,
     CircleAlert,
@@ -15,19 +16,12 @@ import { useRouter } from "next/navigation";
 import { SubmitEvent, useRef, useState } from "react";
 
 const LOGIN_ENDPOINT = "/api/admin/auth/login";
-const AFTER_LOGIN_PATH = "/admin"; // change to wherever your admin dashboard lives
+const AFTER_LOGIN_PATH = "/admin/enquiries"; // change to wherever your admin dashboard lives
 const EMAIL_PATTERN = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
 const inputClass =
     "w-full rounded-lg bg-surface-container-low py-3.5 pl-11 text-body-md text-on-surface transition-colors placeholder:text-on-surface-variant/60 focus:bg-surface-container focus:outline-none focus-visible:ring-2 focus-visible:ring-secondary";
 
-// Pulls a readable message out of the route's error response
-async function readErrorMessage(res: Response) {
-    const data = await res.json().catch(() => null);
-    return typeof data?.error === "string"
-        ? data.error
-        : "Something went wrong. Please try again.";
-}
 export default function AdminLoginForm() {
     const router = useRouter();
     const emailRef = useRef<HTMLInputElement>(null);

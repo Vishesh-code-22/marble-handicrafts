@@ -1,3 +1,4 @@
+import { generateSessionToken, hashSessionToken } from "@/lib/auth/session";
 import connectDB from "@/lib/mongodb";
 import { errorResponse } from "@/lib/utils/response";
 import { validateRequest } from "@/lib/utils/validateRequest";
@@ -6,17 +7,6 @@ import Admin from "@/models/Admin";
 import Session from "@/models/Session";
 import argon2 from "argon2";
 import { NextResponse } from "next/server";
-import { randomBytes, createHash } from "node:crypto";
-
-// Generate the token you give to the client (cookie)
-export function generateSessionToken(): string {
-    return randomBytes(32).toString("hex"); // 256 bits
-}
-
-// Hash it before storing in the DB
-export function hashSessionToken(token: string): string {
-    return createHash("sha256").update(token).digest("hex");
-}
 
 export async function POST(request: Request) {
     // !! WILL COME BACK TO THIS !! There shouldn't be two sessions on the same device

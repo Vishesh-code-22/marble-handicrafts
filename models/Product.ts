@@ -1,15 +1,7 @@
+import { CATEGORIES } from "@/lib/constants/categories";
 import { InferSchemaType, Model, model, models, Schema } from "mongoose";
 
-export const CATEGORIES = [
-    "hindu-gods",
-    "buddha-statues",
-    "jain-tirthankaras",
-    "animal-sculptures",
-    "home-garden-decor",
-    "custom-marble-sculptures",
-] as const;
-
-export type CategoryType = (typeof CATEGORIES)[number];
+export { CATEGORIES, type CategoryType } from "@/lib/constants/categories";
 
 const ProductSchema = new Schema(
     {

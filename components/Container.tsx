@@ -15,7 +15,9 @@ export default function Container({
 }: ContainerProps) {
     return (
         <div style={style} className={className}>
-            <div className="mx-auto w-7xl">{children}</div>
+            <div className="mx-auto w-full max-w-7xl px-space-sm md:px-gutter">
+                {children}
+            </div>
         </div>
     );
 }

@@ -1,7 +1,8 @@
+import { getAdminId } from "@/lib/auth/requireAdmin";
 import connectDB from "@/lib/mongodb";
 import { errorResponse } from "@/lib/utils/response";
 import { validateRequest } from "@/lib/utils/validateRequest";
-import { isNonEmptyString, isRecord } from "@/lib/utils/validation";
+import { isNonEmptyString } from "@/lib/utils/validation";
 import Enquiry from "@/models/Enquiry";
 import Product, { CATEGORIES, type CategoryType } from "@/models/Product";
 
@@ -22,6 +23,8 @@ function isCategory(value: unknown): value is CategoryType {
 }
 
 export async function POST(request: Request) {
+    if (!(await getAdminId())) return errorResponse("Unauthorized", 401);
+
     const result = await validateRequest(request);
     if (!result.success) {
         return result.response;
