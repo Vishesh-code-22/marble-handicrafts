@@ -21,8 +21,6 @@ export default function AboutCta() {
                     </ArrowLink>
                     <a
                         href={ABOUT_CTA.contactHref}
-                        target="_blank"
-                        rel="noopener noreferrer"
                         className="inline-flex items-center rounded-full bg-surface-container-highest px-6 py-3.5 text-label-lg uppercase text-on-surface transition-colors hover:bg-surface-container-high"
                     >
                         Contact Us

@@ -11,6 +11,13 @@ type EnquiryDetails = {
     customerPhone: string;
 };
 
+type ContactDetails = {
+    name: string;
+    phone: string;
+    email: string | null;
+    message: string;
+};
+
 export function buildEnquiryMessage(d: EnquiryDetails) {
     return [
         "Hello Marble Handicrafts,",
@@ -26,4 +33,17 @@ export function buildEnquiryMessage(d: EnquiryDetails) {
 
 export function buildWhatsAppUrl(message: string) {
     return `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
+}
+
+export function buildContactMessage(d: ContactDetails) {
+    return [
+        "Hello Marble Handicrafts,",
+        "I have a question from your website contact form:",
+        "",
+        d.message,
+        "",
+        `• Name: ${d.name}`,
+        `• Phone: ${d.phone}`,
+        ...(d.email ? [`• Email: ${d.email}`] : []),
+    ].join("\n");
 }

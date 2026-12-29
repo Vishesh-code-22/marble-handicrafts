@@ -14,7 +14,7 @@ export default function Navbar() {
                 </div>
                 <ul className="flex space-x-8">
                     <li>
-                        <a href="#">Home</a>
+                        <Link href="/">Home</Link>
                     </li>
                     <li>
                         <Link href="/products">Categories</Link>
@@ -23,7 +23,7 @@ export default function Navbar() {
                         <Link href="/about">About</Link>
                     </li>
                     <li>
-                        <a href="#">Contact</a>
+                        <Link href="/contact">Contact</Link>
                     </li>
                 </ul>
             </nav>

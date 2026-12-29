@@ -67,10 +67,7 @@ export const ABOUT_FEATURES: FeatureContent[] = [
         },
         cta: {
             label: "Request a Commission",
-            href: buildWhatsAppUrl(
-                "Hello Marble Handicrafts,\nI would like to discuss a custom commission.",
-            ),
-            external: true,
+            href: "/contact",
         },
     },
 ];
@@ -80,7 +77,5 @@ export const ABOUT_CTA = {
     title: "Bring Home a Piece of Enduring Heritage",
     body: "Explore our curated collections of hand-carved marble sculptures or reach out to our Jaipur studio to discuss a bespoke piece.",
     primary: { label: "Explore Categories", href: "/products" },
-    contactHref: buildWhatsAppUrl(
-        "Hello Marble Handicrafts,\nI would like to know more about your sculptures.",
-    ),
+    contactHref: "/contact",
 };
